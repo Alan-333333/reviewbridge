@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Export Amazon Reviews to Shopify Judge.me CSV (2026 Guide) — ReviewBridge</title>
+  <meta name="description" content="Step-by-step guide to formatting and importing Amazon product reviews into Shopify Judge.me using the exact official CSV headers, UTF-8 encoding, and HD photo URLs." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #e2e8f0; max-width: 820px; margin: 0 auto; padding: 40px 24px 72px; line-height: 1.7; }
+    a { color: #34d399; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 32px; color: #fff; line-height: 1.25; margin: 18px 0 12px; }
+    h2 { font-size: 21px; color: #fff; margin: 32px 0 12px; }
+    p { margin-bottom: 14px; color: #cbd5e1; }
+    ul, ol { margin: 0 0 16px 22px; color: #cbd5e1; }
+    li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 14px; }
+    th, td { border: 1px solid #1e293b; padding: 10px 12px; text-align: left; }
+    th { background: #111827; color: #fff; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 5px; font-size: 13px; color: #38bdf8; }
+    .cta-box { background: #111827; border: 1px solid #10b981; border-radius: 12px; padding: 22px; margin: 32px 0; }
+    .cta-box h3 { color: #fff; margin-bottom: 8px; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 8px; background: #10b981; color: #022c22; font-weight: 700; text-decoration: none; }
+    footer { border-top: 1px solid #1e293b; margin-top: 48px; padding-top: 20px; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">← Back to ReviewBridge</a> &nbsp;|&nbsp; <a href="./loox-csv-guide.html">Loox CSV Guide →</a></p>
+  <h1>How to Export Amazon Reviews to Shopify Judge.me CSV (2026 Format Guide)</h1>
+  <p>Importing product reviews into <strong>Judge.me</strong> on Shopify fails most often because of three small CSV mistakes: empty review body rows, non-UTF-8 encoding, or broken Amazon thumbnail URLs. Here is the exact official Judge.me CSV schema and how to generate a clean file in one click.</p>
+
+  <h2>1. Exact Official Judge.me CSV Column Headers</h2>
+  <table>
+    <thead>
+      <tr><th>Column Header</th><th>Required?</th><th>Formatting Rule</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>title</code></td><td>Optional</td><td>Short headline of the review.</td></tr>
+      <tr><td><code>body</code></td><td><strong>Required</strong></td><td>Main review text (max 5,000 chars). Rows with star ratings only and empty body are rejected by Judge.me.</td></tr>
+      <tr><td><code>rating</code></td><td><strong>Required</strong></td><td>Whole integer from <code>1</code> to <code>5</code>.</td></tr>
+      <tr><td><code>review_date</code></td><td>Recommended</td><td>Standard ISO date format <code>YYYY-MM-DD</code>.</td></tr>
+      <tr><td><code>reviewer_name</code></td><td>Recommended</td><td>Display name shown on your Shopify storefront.</td></tr>
+      <tr><td><code>reviewer_email</code></td><td>Optional</td><td>Can be left blank for migrated reviews.</td></tr>
+      <tr><td><code>product_handle</code></td><td>Required for product reviews</td><td>The last slug of your Shopify product URL (e.g. <code>ergonomic-desk-lamp</code> from <code>/products/ergonomic-desk-lamp</code>).</td></tr>
+      <tr><td><code>picture_urls</code></td><td>Optional</td><td>Up to 5 direct <code>.jpg</code> / <code>.png</code> URLs separated by commas with <strong>no spaces</strong>.</td></tr>
+      <tr><td><code>curated</code></td><td>Optional</td><td>Set to <code>ok</code> to auto-publish upon import.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Three Common Judge.me Import Errors (and How ReviewBridge Prevents Them)</h2>
+  <ul>
+    <li><strong>Blurry 88px thumbnail photos:</strong> Raw Amazon review image URLs end in <code>._SY88.jpg</code> or <code>._SY500_.jpg</code>. Stripping the sizing suffix upgrades them to full-resolution <code>.jpg</code> photos automatically.</li>
+    <li><strong>Leftover "Amazon" mentions:</strong> Storefront trust drops immediately if a review says "Fast Amazon shipping!" ReviewBridge lets you find and replace marketplace or competitor words locally before export.</li>
+    <li><strong>Broken characters in Excel/Shopify:</strong> Always export UTF-8 with BOM so accents, quotes, and line breaks import cleanly.</li>
+  </ul>
+
+  <h2>3. How to Upload Your CSV into Judge.me</h2>
+  <ol>
+    <li>Open your Shopify Admin → <strong>Apps</strong> → <strong>Judge.me</strong>.</li>
+    <li>Go to <strong>Manage Reviews</strong> → <strong>Import &amp; Export</strong> → <strong>Import Reviews</strong>.</li>
+    <li>Select <strong>From CSV file (Judge.me template)</strong> and upload the CSV generated by ReviewBridge.</li>
+  </ol>
+
+  <div class="cta-box">
+    <h3>Export Judge.me-Ready CSVs in 1 Click</h3>
+    <p>ReviewBridge runs 100% locally in Chrome—no $79/mo subscriptions, no remote servers, free starter tier (up to 20 reviews/export) and $9.99 one-time Pro Lifetime License.</p>
+    <a class="btn" href="./index.html#pricing">View ReviewBridge Pricing</a>
+  </div>
+
+  <footer>
+    © 2026 ReviewBridge • Operated by Tian Jin Pu La Na Ke Ji You Xian Gong Si • Support: <a href="mailto:gasshaker@gmail.com">gasshaker@gmail.com</a>
+  </footer>
+</body>
+</html>

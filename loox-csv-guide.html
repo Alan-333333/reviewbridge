@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Import Amazon Reviews into Loox on Shopify (Exact CSV Guide 2026) — ReviewBridge</title>
+  <meta name="description" content="Avoid the Loox 'Review date invalid' error. Learn the exact official Loox CSV column headers, strict YYYY-MM-DD date format, and photo_url rules for Shopify." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #e2e8f0; max-width: 820px; margin: 0 auto; padding: 40px 24px 72px; line-height: 1.7; }
+    a { color: #34d399; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 32px; color: #fff; line-height: 1.25; margin: 18px 0 12px; }
+    h2 { font-size: 21px; color: #fff; margin: 32px 0 12px; }
+    p { margin-bottom: 14px; color: #cbd5e1; }
+    ul, ol { margin: 0 0 16px 22px; color: #cbd5e1; }
+    li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 14px; }
+    th, td { border: 1px solid #1e293b; padding: 10px 12px; text-align: left; }
+    th { background: #111827; color: #fff; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 5px; font-size: 13px; color: #38bdf8; }
+    .cta-box { background: #111827; border: 1px solid #10b981; border-radius: 12px; padding: 22px; margin: 32px 0; }
+    .cta-box h3 { color: #fff; margin-bottom: 8px; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 8px; background: #10b981; color: #022c22; font-weight: 700; text-decoration: none; }
+    footer { border-top: 1px solid #1e293b; margin-top: 48px; padding-top: 20px; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">← Back to ReviewBridge</a> &nbsp;|&nbsp; <a href="./judgeme-csv-guide.html">Judge.me CSV Guide →</a></p>
+  <h1>How to Import Amazon Reviews into Loox on Shopify (Exact 2026 CSV Guide)</h1>
+  <p><strong>Loox</strong> is strict about custom CSV imports: renaming a single header or leaving dates in US text format (<code>November 18, 2026</code>) immediately triggers a <em>"Review date invalid"</em> import failure. Below is the exact Loox CSV specification.</p>
+
+  <h2>1. Exact Official Loox CSV Column Headers</h2>
+  <table>
+    <thead>
+      <tr><th>Column Header</th><th>Status</th><th>Strict Loox Rule</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>product_handle</code></td><td><strong>Required</strong></td><td>Exact Shopify product handle from <code>/products/your-handle</code>. Must match an active product.</td></tr>
+      <tr><td><code>rating</code></td><td><strong>Required</strong></td><td>Whole integer from <code>1</code> to <code>5</code>.</td></tr>
+      <tr><td><code>author</code></td><td><strong>Required</strong></td><td>Reviewer display name.</td></tr>
+      <tr><td><code>email</code></td><td>Optional</td><td>Can remain blank.</td></tr>
+      <tr><td><code>body</code></td><td><strong>Required</strong></td><td>Non-empty review text.</td></tr>
+      <tr><td><code>title</code></td><td>Optional</td><td>Review headline.</td></tr>
+      <tr><td><code>created_at</code></td><td>Recommended</td><td><strong>Must be strict <code>YYYY-MM-DD</code></strong> (e.g. <code>2026-11-18</code>). Any other format fails validation.</td></tr>
+      <tr><td><code>photo_url</code></td><td>Optional</td><td>Up to 5 direct public <code>.jpg</code> / <code>.png</code> links separated by commas.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Fixing Localized Amazon Dates Automatically</h2>
+  <p>Amazon displays dates differently across US, UK, German, French, and Spanish marketplaces (e.g., <em>"Reviewed in the United States on November 18, 2026"</em> or <em>"Rezension aus Deutschland vom 18. November 2026"</em>). ReviewBridge automatically parses localized Amazon dates into strict <code>YYYY-MM-DD</code> so Loox accepts every row without manual Excel formulas.</p>
+
+  <h2>3. Upload to Loox in 30 Seconds</h2>
+  <ol>
+    <li>Open your Shopify Admin → <strong>Apps</strong> → <strong>Loox</strong>.</li>
+    <li>Navigate to <strong>Reviews</strong> → <strong>Import Reviews</strong> → <strong>Import from Spreadsheet (CSV)</strong>.</li>
+    <li>Select the UTF-8 CSV exported by ReviewBridge with your Shopify <code>product_handle</code> pre-filled.</li>
+  </ol>
+
+  <div class="cta-box">
+    <h3>Generate Loox-Ready CSVs Locally in Chrome</h3>
+    <p>Filter 4★ &amp; 5★ verified reviews, upgrade thumbnails to HD photos, and strip marketplace mentions in one click. Free starter tier + $9.99 one-time Pro License.</p>
+    <a class="btn" href="./index.html#pricing">View ReviewBridge Pricing</a>
+  </div>
+
+  <footer>
+    © 2026 ReviewBridge • Operated by Tian Jin Pu La Na Ke Ji You Xian Gong Si • Support: <a href="mailto:gasshaker@gmail.com">gasshaker@gmail.com</a>
+  </footer>
+</body>
+</html>
