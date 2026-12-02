@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviewBridge — Export Product Reviews to Shopify Judge.me &amp; Loox CSV</title>
+  <meta name="description" content="One-click Chrome extension that formats and exports clean product reviews into official Judge.me and Loox CSV templates locally in your browser." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1120; color: #f8fafc; line-height: 1.6; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; border-bottom: 1px solid #1e293b; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: #fff; text-decoration: none; }
+    .logo { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, #f59e0b, #10b981); color: #0b1120; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: #94a3b8; text-decoration: none; }
+    .nav-links a:hover { color: #fff; }
+    .hero { text-align: center; padding: 72px 0 56px; }
+    .pill { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(16, 185, 129, 0.14); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35); font-size: 12px; font-weight: 600; margin-bottom: 18px; }
+    h1 { font-size: 42px; line-height: 1.18; font-weight: 800; margin-bottom: 18px; letter-spacing: -0.02em; }
+    .hero p { font-size: 18px; color: #94a3b8; max-width: 680px; margin: 0 auto 30px; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn { padding: 13px 24px; border-radius: 10px; font-weight: 700; font-size: 15px; text-decoration: none; display: inline-block; }
+    .btn-primary { background: linear-gradient(135deg, #10b981, #059669); color: #022c22; }
+    .btn-outline { border: 1px solid #334155; color: #e2e8f0; background: #111827; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; padding: 36px 0; }
+    .card { background: #111827; border: 1px solid #1e293b; border-radius: 14px; padding: 24px; }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: #fff; }
+    .card p { font-size: 14px; color: #94a3b8; }
+    .pricing { padding: 48px 0 64px; }
+    .section-title { text-align: center; font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: #94a3b8; margin-bottom: 32px; font-size: 15px; }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; max-width: 720px; margin: 0 auto; }
+    .price-card { background: #111827; border: 1px solid #1e293b; border-radius: 16px; padding: 28px; }
+    .price-card.featured { border-color: #10b981; box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35); }
+    .price { font-size: 36px; font-weight: 800; margin: 12px 0; }
+    .price span { font-size: 14px; font-weight: 500; color: #94a3b8; }
+    ul { list-style: none; margin: 18px 0 24px; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #cbd5e1; }
+    ul li::before { content: "✓ "; color: #34d399; font-weight: 700; }
+    footer { border-top: 1px solid #1e293b; padding: 32px 0; color: #64748b; font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+    footer a { color: #94a3b8; text-decoration: none; margin-right: 16px; }
+    footer a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="./index.html"><span class="logo">RB</span> ReviewBridge</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./refund.html">Refunds</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="pill">Chrome Extension • 100% Local In-Browser Processing</div>
+      <h1>Clean Product Reviews to Shopify<br />Judge.me &amp; Loox CSV in One Click</h1>
+      <p>Stop paying $79/mo for bloated e-commerce suites just to format review CSVs. ReviewBridge runs locally in Chrome, normalizes dates &amp; HD image URLs, cleans brand mentions, and exports import-ready CSV files.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Get Pro License — $9.99 One-Time</a>
+        <a class="btn btn-outline" href="#features">See How It Works</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Official Judge.me &amp; Loox Templates</h3>
+        <p>Exports exact UTF-8 CSV headers, strict <code>YYYY-MM-DD</code> dates for Loox, and comma-separated HD photo URLs (max 5 per review) so Shopify imports succeed on the first try.</p>
+      </div>
+      <div class="card">
+        <h3>Built-In Brand Word Cleaner</h3>
+        <p>Automatically strip marketplace boilerplate and replace marketplace or competitor words before generating your store CSV.</p>
+      </div>
+      <div class="card">
+        <h3>100% Local &amp; Privacy-First</h3>
+        <p>Everything runs locally inside your Chrome browser tab. We never collect, store, or transmit your browsing data, store handles, or exported CSV files to external servers.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <p class="section-sub">Start free to test your Shopify import. Upgrade once for unlimited exports—no recurring subscriptions.</p>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>Free Starter</h3>
+          <div class="price">$0 <span>forever</span></div>
+          <ul>
+            <li>Up to 20 reviews per CSV export</li>
+            <li>Official Judge.me &amp; Loox CSV formats</li>
+            <li>Strict YYYY-MM-DD date normalization</li>
+            <li>100% local in-browser processing</li>
+          </ul>
+        </div>
+        <div class="price-card featured">
+          <h3>Pro Lifetime License</h3>
+          <div class="price">$9.99 <span>one-time</span></div>
+          <ul>
+            <li>Unlimited reviews &amp; multi-page exports</li>
+            <li>HD review photo URL upgrader</li>
+            <li>Custom brand-word find &amp; replace</li>
+            <li>Instant license key delivery via Creem</li>
+            <li>14-day hassle-free refund guarantee</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 ReviewBridge • Built by Prana Data Tools</div>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./refund.html">Refund Policy</a>
+        <a href="mailto:gasshaker@gmail.com">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
